@@ -1,0 +1,17 @@
+
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "STM32 Debug (WSL)",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "external",
+      "gdbTarget": "localhost:3333",
+      "cwd": "${workspaceFolder}",
+      "executable": "build/bluepill2.elf",
+      "device": "STM32F103C8",
+      "runToEntryPoint": "main"
+    }
+  ]
+}

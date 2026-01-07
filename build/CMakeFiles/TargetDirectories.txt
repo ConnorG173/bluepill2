@@ -1,0 +1,6 @@
+/mnt/c/Users/consp/stm32/bluepill2/build/CMakeFiles/bluepill2.dir
+/mnt/c/Users/consp/stm32/bluepill2/build/CMakeFiles/edit_cache.dir
+/mnt/c/Users/consp/stm32/bluepill2/build/CMakeFiles/rebuild_cache.dir
+/mnt/c/Users/consp/stm32/bluepill2/build/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir
+/mnt/c/Users/consp/stm32/bluepill2/build/cmake/stm32cubemx/CMakeFiles/edit_cache.dir
+/mnt/c/Users/consp/stm32/bluepill2/build/cmake/stm32cubemx/CMakeFiles/rebuild_cache.dir
