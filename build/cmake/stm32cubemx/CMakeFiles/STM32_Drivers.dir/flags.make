@@ -4,7 +4,7 @@
 # compile C with /usr/bin/arm-none-eabi-gcc
 C_DEFINES = -DDEBUG -DSTM32F103xB -DUSE_HAL_DRIVER
 
-C_INCLUDES = -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Core/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Include
+C_INCLUDES = -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Core/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Include
 
-C_FLAGS =  -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -Wall -fdata-sections -ffunction-sections -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m3 -mthumb -mfloat-abi=soft
+C_FLAGS =  -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -Wall -fdata-sections -ffunction-sections -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11
 

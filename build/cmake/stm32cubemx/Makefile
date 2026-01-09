@@ -418,6 +418,30 @@ __/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc_ex.c.s:
 	cd /mnt/c/Users/consp/stm32/bluepill2/build && $(MAKE) $(MAKESILENT) -f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/build.make cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc_ex.c.s
 .PHONY : __/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc_ex.c.s
 
+__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.obj: __/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.c.obj
+.PHONY : __/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.obj
+
+# target to build an object file
+__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.c.obj:
+	cd /mnt/c/Users/consp/stm32/bluepill2/build && $(MAKE) $(MAKESILENT) -f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/build.make cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.c.obj
+.PHONY : __/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.c.obj
+
+__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.i: __/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.c.i
+.PHONY : __/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.i
+
+# target to preprocess a source file
+__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.c.i:
+	cd /mnt/c/Users/consp/stm32/bluepill2/build && $(MAKE) $(MAKESILENT) -f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/build.make cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.c.i
+.PHONY : __/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.c.i
+
+__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.s: __/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.c.s
+.PHONY : __/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.s
+
+# target to generate assembly for a file
+__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.c.s:
+	cd /mnt/c/Users/consp/stm32/bluepill2/build && $(MAKE) $(MAKESILENT) -f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/build.make cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.c.s
+.PHONY : __/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.c.s
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -463,6 +487,9 @@ help:
 	@echo "... __/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc_ex.obj"
 	@echo "... __/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc_ex.i"
 	@echo "... __/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc_ex.s"
+	@echo "... __/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.obj"
+	@echo "... __/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.i"
+	@echo "... __/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.s"
 .PHONY : help
 
 

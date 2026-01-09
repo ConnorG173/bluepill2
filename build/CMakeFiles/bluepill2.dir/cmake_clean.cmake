@@ -4,6 +4,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/bluepill2.dir/Core/Src/gpio.c.obj.d"
   "CMakeFiles/bluepill2.dir/Core/Src/main.c.obj"
   "CMakeFiles/bluepill2.dir/Core/Src/main.c.obj.d"
+  "CMakeFiles/bluepill2.dir/Core/Src/spi.c.obj"
+  "CMakeFiles/bluepill2.dir/Core/Src/spi.c.obj.d"
   "CMakeFiles/bluepill2.dir/Core/Src/stm32f1xx_hal_msp.c.obj"
   "CMakeFiles/bluepill2.dir/Core/Src/stm32f1xx_hal_msp.c.obj.d"
   "CMakeFiles/bluepill2.dir/Core/Src/stm32f1xx_it.c.obj"
