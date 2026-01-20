@@ -83,38 +83,10 @@ CMakeFiles/bluepill2.dir/Core/Src/main.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/bluepill2.dir/Core/Src/main.c.s"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /mnt/c/Users/consp/stm32/bluepill2/Core/Src/main.c -o CMakeFiles/bluepill2.dir/Core/Src/main.c.s
 
-CMakeFiles/bluepill2.dir/Core/Src/gpio.c.obj: CMakeFiles/bluepill2.dir/flags.make
-CMakeFiles/bluepill2.dir/Core/Src/gpio.c.obj: /mnt/c/Users/consp/stm32/bluepill2/Core/Src/gpio.c
-CMakeFiles/bluepill2.dir/Core/Src/gpio.c.obj: CMakeFiles/bluepill2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/consp/stm32/bluepill2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building C object CMakeFiles/bluepill2.dir/Core/Src/gpio.c.obj"
-	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/bluepill2.dir/Core/Src/gpio.c.obj -MF CMakeFiles/bluepill2.dir/Core/Src/gpio.c.obj.d -o CMakeFiles/bluepill2.dir/Core/Src/gpio.c.obj -c /mnt/c/Users/consp/stm32/bluepill2/Core/Src/gpio.c
-
-CMakeFiles/bluepill2.dir/Core/Src/gpio.c.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/bluepill2.dir/Core/Src/gpio.c.i"
-	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /mnt/c/Users/consp/stm32/bluepill2/Core/Src/gpio.c > CMakeFiles/bluepill2.dir/Core/Src/gpio.c.i
-
-CMakeFiles/bluepill2.dir/Core/Src/gpio.c.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/bluepill2.dir/Core/Src/gpio.c.s"
-	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /mnt/c/Users/consp/stm32/bluepill2/Core/Src/gpio.c -o CMakeFiles/bluepill2.dir/Core/Src/gpio.c.s
-
-CMakeFiles/bluepill2.dir/Core/Src/spi.c.obj: CMakeFiles/bluepill2.dir/flags.make
-CMakeFiles/bluepill2.dir/Core/Src/spi.c.obj: /mnt/c/Users/consp/stm32/bluepill2/Core/Src/spi.c
-CMakeFiles/bluepill2.dir/Core/Src/spi.c.obj: CMakeFiles/bluepill2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/consp/stm32/bluepill2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building C object CMakeFiles/bluepill2.dir/Core/Src/spi.c.obj"
-	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/bluepill2.dir/Core/Src/spi.c.obj -MF CMakeFiles/bluepill2.dir/Core/Src/spi.c.obj.d -o CMakeFiles/bluepill2.dir/Core/Src/spi.c.obj -c /mnt/c/Users/consp/stm32/bluepill2/Core/Src/spi.c
-
-CMakeFiles/bluepill2.dir/Core/Src/spi.c.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/bluepill2.dir/Core/Src/spi.c.i"
-	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /mnt/c/Users/consp/stm32/bluepill2/Core/Src/spi.c > CMakeFiles/bluepill2.dir/Core/Src/spi.c.i
-
-CMakeFiles/bluepill2.dir/Core/Src/spi.c.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/bluepill2.dir/Core/Src/spi.c.s"
-	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /mnt/c/Users/consp/stm32/bluepill2/Core/Src/spi.c -o CMakeFiles/bluepill2.dir/Core/Src/spi.c.s
-
 CMakeFiles/bluepill2.dir/Core/Src/stm32f1xx_it.c.obj: CMakeFiles/bluepill2.dir/flags.make
 CMakeFiles/bluepill2.dir/Core/Src/stm32f1xx_it.c.obj: /mnt/c/Users/consp/stm32/bluepill2/Core/Src/stm32f1xx_it.c
 CMakeFiles/bluepill2.dir/Core/Src/stm32f1xx_it.c.obj: CMakeFiles/bluepill2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/consp/stm32/bluepill2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building C object CMakeFiles/bluepill2.dir/Core/Src/stm32f1xx_it.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/consp/stm32/bluepill2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building C object CMakeFiles/bluepill2.dir/Core/Src/stm32f1xx_it.c.obj"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/bluepill2.dir/Core/Src/stm32f1xx_it.c.obj -MF CMakeFiles/bluepill2.dir/Core/Src/stm32f1xx_it.c.obj.d -o CMakeFiles/bluepill2.dir/Core/Src/stm32f1xx_it.c.obj -c /mnt/c/Users/consp/stm32/bluepill2/Core/Src/stm32f1xx_it.c
 
 CMakeFiles/bluepill2.dir/Core/Src/stm32f1xx_it.c.i: cmake_force
@@ -125,10 +97,80 @@ CMakeFiles/bluepill2.dir/Core/Src/stm32f1xx_it.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/bluepill2.dir/Core/Src/stm32f1xx_it.c.s"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /mnt/c/Users/consp/stm32/bluepill2/Core/Src/stm32f1xx_it.c -o CMakeFiles/bluepill2.dir/Core/Src/stm32f1xx_it.c.s
 
+CMakeFiles/bluepill2.dir/Core/Src/hcsr04.c.obj: CMakeFiles/bluepill2.dir/flags.make
+CMakeFiles/bluepill2.dir/Core/Src/hcsr04.c.obj: /mnt/c/Users/consp/stm32/bluepill2/Core/Src/hcsr04.c
+CMakeFiles/bluepill2.dir/Core/Src/hcsr04.c.obj: CMakeFiles/bluepill2.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/consp/stm32/bluepill2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building C object CMakeFiles/bluepill2.dir/Core/Src/hcsr04.c.obj"
+	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/bluepill2.dir/Core/Src/hcsr04.c.obj -MF CMakeFiles/bluepill2.dir/Core/Src/hcsr04.c.obj.d -o CMakeFiles/bluepill2.dir/Core/Src/hcsr04.c.obj -c /mnt/c/Users/consp/stm32/bluepill2/Core/Src/hcsr04.c
+
+CMakeFiles/bluepill2.dir/Core/Src/hcsr04.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/bluepill2.dir/Core/Src/hcsr04.c.i"
+	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /mnt/c/Users/consp/stm32/bluepill2/Core/Src/hcsr04.c > CMakeFiles/bluepill2.dir/Core/Src/hcsr04.c.i
+
+CMakeFiles/bluepill2.dir/Core/Src/hcsr04.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/bluepill2.dir/Core/Src/hcsr04.c.s"
+	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /mnt/c/Users/consp/stm32/bluepill2/Core/Src/hcsr04.c -o CMakeFiles/bluepill2.dir/Core/Src/hcsr04.c.s
+
+CMakeFiles/bluepill2.dir/Core/Src/uprintf.c.obj: CMakeFiles/bluepill2.dir/flags.make
+CMakeFiles/bluepill2.dir/Core/Src/uprintf.c.obj: /mnt/c/Users/consp/stm32/bluepill2/Core/Src/uprintf.c
+CMakeFiles/bluepill2.dir/Core/Src/uprintf.c.obj: CMakeFiles/bluepill2.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/consp/stm32/bluepill2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building C object CMakeFiles/bluepill2.dir/Core/Src/uprintf.c.obj"
+	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/bluepill2.dir/Core/Src/uprintf.c.obj -MF CMakeFiles/bluepill2.dir/Core/Src/uprintf.c.obj.d -o CMakeFiles/bluepill2.dir/Core/Src/uprintf.c.obj -c /mnt/c/Users/consp/stm32/bluepill2/Core/Src/uprintf.c
+
+CMakeFiles/bluepill2.dir/Core/Src/uprintf.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/bluepill2.dir/Core/Src/uprintf.c.i"
+	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /mnt/c/Users/consp/stm32/bluepill2/Core/Src/uprintf.c > CMakeFiles/bluepill2.dir/Core/Src/uprintf.c.i
+
+CMakeFiles/bluepill2.dir/Core/Src/uprintf.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/bluepill2.dir/Core/Src/uprintf.c.s"
+	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /mnt/c/Users/consp/stm32/bluepill2/Core/Src/uprintf.c -o CMakeFiles/bluepill2.dir/Core/Src/uprintf.c.s
+
+CMakeFiles/bluepill2.dir/Core/Src/usart_stm32f103.c.obj: CMakeFiles/bluepill2.dir/flags.make
+CMakeFiles/bluepill2.dir/Core/Src/usart_stm32f103.c.obj: /mnt/c/Users/consp/stm32/bluepill2/Core/Src/usart_stm32f103.c
+CMakeFiles/bluepill2.dir/Core/Src/usart_stm32f103.c.obj: CMakeFiles/bluepill2.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/consp/stm32/bluepill2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building C object CMakeFiles/bluepill2.dir/Core/Src/usart_stm32f103.c.obj"
+	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/bluepill2.dir/Core/Src/usart_stm32f103.c.obj -MF CMakeFiles/bluepill2.dir/Core/Src/usart_stm32f103.c.obj.d -o CMakeFiles/bluepill2.dir/Core/Src/usart_stm32f103.c.obj -c /mnt/c/Users/consp/stm32/bluepill2/Core/Src/usart_stm32f103.c
+
+CMakeFiles/bluepill2.dir/Core/Src/usart_stm32f103.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/bluepill2.dir/Core/Src/usart_stm32f103.c.i"
+	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /mnt/c/Users/consp/stm32/bluepill2/Core/Src/usart_stm32f103.c > CMakeFiles/bluepill2.dir/Core/Src/usart_stm32f103.c.i
+
+CMakeFiles/bluepill2.dir/Core/Src/usart_stm32f103.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/bluepill2.dir/Core/Src/usart_stm32f103.c.s"
+	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /mnt/c/Users/consp/stm32/bluepill2/Core/Src/usart_stm32f103.c -o CMakeFiles/bluepill2.dir/Core/Src/usart_stm32f103.c.s
+
+CMakeFiles/bluepill2.dir/Core/Src/gpio.c.obj: CMakeFiles/bluepill2.dir/flags.make
+CMakeFiles/bluepill2.dir/Core/Src/gpio.c.obj: /mnt/c/Users/consp/stm32/bluepill2/Core/Src/gpio.c
+CMakeFiles/bluepill2.dir/Core/Src/gpio.c.obj: CMakeFiles/bluepill2.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/consp/stm32/bluepill2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building C object CMakeFiles/bluepill2.dir/Core/Src/gpio.c.obj"
+	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/bluepill2.dir/Core/Src/gpio.c.obj -MF CMakeFiles/bluepill2.dir/Core/Src/gpio.c.obj.d -o CMakeFiles/bluepill2.dir/Core/Src/gpio.c.obj -c /mnt/c/Users/consp/stm32/bluepill2/Core/Src/gpio.c
+
+CMakeFiles/bluepill2.dir/Core/Src/gpio.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/bluepill2.dir/Core/Src/gpio.c.i"
+	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /mnt/c/Users/consp/stm32/bluepill2/Core/Src/gpio.c > CMakeFiles/bluepill2.dir/Core/Src/gpio.c.i
+
+CMakeFiles/bluepill2.dir/Core/Src/gpio.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/bluepill2.dir/Core/Src/gpio.c.s"
+	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /mnt/c/Users/consp/stm32/bluepill2/Core/Src/gpio.c -o CMakeFiles/bluepill2.dir/Core/Src/gpio.c.s
+
+CMakeFiles/bluepill2.dir/Core/Src/tim.c.obj: CMakeFiles/bluepill2.dir/flags.make
+CMakeFiles/bluepill2.dir/Core/Src/tim.c.obj: /mnt/c/Users/consp/stm32/bluepill2/Core/Src/tim.c
+CMakeFiles/bluepill2.dir/Core/Src/tim.c.obj: CMakeFiles/bluepill2.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/consp/stm32/bluepill2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building C object CMakeFiles/bluepill2.dir/Core/Src/tim.c.obj"
+	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/bluepill2.dir/Core/Src/tim.c.obj -MF CMakeFiles/bluepill2.dir/Core/Src/tim.c.obj.d -o CMakeFiles/bluepill2.dir/Core/Src/tim.c.obj -c /mnt/c/Users/consp/stm32/bluepill2/Core/Src/tim.c
+
+CMakeFiles/bluepill2.dir/Core/Src/tim.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/bluepill2.dir/Core/Src/tim.c.i"
+	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /mnt/c/Users/consp/stm32/bluepill2/Core/Src/tim.c > CMakeFiles/bluepill2.dir/Core/Src/tim.c.i
+
+CMakeFiles/bluepill2.dir/Core/Src/tim.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/bluepill2.dir/Core/Src/tim.c.s"
+	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /mnt/c/Users/consp/stm32/bluepill2/Core/Src/tim.c -o CMakeFiles/bluepill2.dir/Core/Src/tim.c.s
+
 CMakeFiles/bluepill2.dir/Core/Src/stm32f1xx_hal_msp.c.obj: CMakeFiles/bluepill2.dir/flags.make
 CMakeFiles/bluepill2.dir/Core/Src/stm32f1xx_hal_msp.c.obj: /mnt/c/Users/consp/stm32/bluepill2/Core/Src/stm32f1xx_hal_msp.c
 CMakeFiles/bluepill2.dir/Core/Src/stm32f1xx_hal_msp.c.obj: CMakeFiles/bluepill2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/consp/stm32/bluepill2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building C object CMakeFiles/bluepill2.dir/Core/Src/stm32f1xx_hal_msp.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/consp/stm32/bluepill2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building C object CMakeFiles/bluepill2.dir/Core/Src/stm32f1xx_hal_msp.c.obj"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/bluepill2.dir/Core/Src/stm32f1xx_hal_msp.c.obj -MF CMakeFiles/bluepill2.dir/Core/Src/stm32f1xx_hal_msp.c.obj.d -o CMakeFiles/bluepill2.dir/Core/Src/stm32f1xx_hal_msp.c.obj -c /mnt/c/Users/consp/stm32/bluepill2/Core/Src/stm32f1xx_hal_msp.c
 
 CMakeFiles/bluepill2.dir/Core/Src/stm32f1xx_hal_msp.c.i: cmake_force
@@ -142,7 +184,7 @@ CMakeFiles/bluepill2.dir/Core/Src/stm32f1xx_hal_msp.c.s: cmake_force
 CMakeFiles/bluepill2.dir/Core/Src/sysmem.c.obj: CMakeFiles/bluepill2.dir/flags.make
 CMakeFiles/bluepill2.dir/Core/Src/sysmem.c.obj: /mnt/c/Users/consp/stm32/bluepill2/Core/Src/sysmem.c
 CMakeFiles/bluepill2.dir/Core/Src/sysmem.c.obj: CMakeFiles/bluepill2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/consp/stm32/bluepill2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building C object CMakeFiles/bluepill2.dir/Core/Src/sysmem.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/consp/stm32/bluepill2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building C object CMakeFiles/bluepill2.dir/Core/Src/sysmem.c.obj"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/bluepill2.dir/Core/Src/sysmem.c.obj -MF CMakeFiles/bluepill2.dir/Core/Src/sysmem.c.obj.d -o CMakeFiles/bluepill2.dir/Core/Src/sysmem.c.obj -c /mnt/c/Users/consp/stm32/bluepill2/Core/Src/sysmem.c
 
 CMakeFiles/bluepill2.dir/Core/Src/sysmem.c.i: cmake_force
@@ -156,7 +198,7 @@ CMakeFiles/bluepill2.dir/Core/Src/sysmem.c.s: cmake_force
 CMakeFiles/bluepill2.dir/Core/Src/syscalls.c.obj: CMakeFiles/bluepill2.dir/flags.make
 CMakeFiles/bluepill2.dir/Core/Src/syscalls.c.obj: /mnt/c/Users/consp/stm32/bluepill2/Core/Src/syscalls.c
 CMakeFiles/bluepill2.dir/Core/Src/syscalls.c.obj: CMakeFiles/bluepill2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/consp/stm32/bluepill2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building C object CMakeFiles/bluepill2.dir/Core/Src/syscalls.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/consp/stm32/bluepill2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building C object CMakeFiles/bluepill2.dir/Core/Src/syscalls.c.obj"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/bluepill2.dir/Core/Src/syscalls.c.obj -MF CMakeFiles/bluepill2.dir/Core/Src/syscalls.c.obj.d -o CMakeFiles/bluepill2.dir/Core/Src/syscalls.c.obj -c /mnt/c/Users/consp/stm32/bluepill2/Core/Src/syscalls.c
 
 CMakeFiles/bluepill2.dir/Core/Src/syscalls.c.i: cmake_force
@@ -169,7 +211,7 @@ CMakeFiles/bluepill2.dir/Core/Src/syscalls.c.s: cmake_force
 
 CMakeFiles/bluepill2.dir/startup_stm32f103xb.s.obj: CMakeFiles/bluepill2.dir/flags.make
 CMakeFiles/bluepill2.dir/startup_stm32f103xb.s.obj: /mnt/c/Users/consp/stm32/bluepill2/startup_stm32f103xb.s
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/consp/stm32/bluepill2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building ASM object CMakeFiles/bluepill2.dir/startup_stm32f103xb.s.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/consp/stm32/bluepill2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building ASM object CMakeFiles/bluepill2.dir/startup_stm32f103xb.s.obj"
 	/usr/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -o CMakeFiles/bluepill2.dir/startup_stm32f103xb.s.obj -c /mnt/c/Users/consp/stm32/bluepill2/startup_stm32f103xb.s
 
 CMakeFiles/bluepill2.dir/startup_stm32f103xb.s.i: cmake_force
@@ -183,9 +225,12 @@ CMakeFiles/bluepill2.dir/startup_stm32f103xb.s.s: cmake_force
 # Object files for target bluepill2
 bluepill2_OBJECTS = \
 "CMakeFiles/bluepill2.dir/Core/Src/main.c.obj" \
-"CMakeFiles/bluepill2.dir/Core/Src/gpio.c.obj" \
-"CMakeFiles/bluepill2.dir/Core/Src/spi.c.obj" \
 "CMakeFiles/bluepill2.dir/Core/Src/stm32f1xx_it.c.obj" \
+"CMakeFiles/bluepill2.dir/Core/Src/hcsr04.c.obj" \
+"CMakeFiles/bluepill2.dir/Core/Src/uprintf.c.obj" \
+"CMakeFiles/bluepill2.dir/Core/Src/usart_stm32f103.c.obj" \
+"CMakeFiles/bluepill2.dir/Core/Src/gpio.c.obj" \
+"CMakeFiles/bluepill2.dir/Core/Src/tim.c.obj" \
 "CMakeFiles/bluepill2.dir/Core/Src/stm32f1xx_hal_msp.c.obj" \
 "CMakeFiles/bluepill2.dir/Core/Src/sysmem.c.obj" \
 "CMakeFiles/bluepill2.dir/Core/Src/syscalls.c.obj" \
@@ -195,7 +240,8 @@ bluepill2_OBJECTS = \
 bluepill2_EXTERNAL_OBJECTS = \
 "/mnt/c/Users/consp/stm32/bluepill2/build/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f1xx.c.obj" \
 "/mnt/c/Users/consp/stm32/bluepill2/build/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio_ex.c.obj" \
-"/mnt/c/Users/consp/stm32/bluepill2/build/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.c.obj" \
+"/mnt/c/Users/consp/stm32/bluepill2/build/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c.obj" \
+"/mnt/c/Users/consp/stm32/bluepill2/build/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.c.obj" \
 "/mnt/c/Users/consp/stm32/bluepill2/build/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.obj" \
 "/mnt/c/Users/consp/stm32/bluepill2/build/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj" \
 "/mnt/c/Users/consp/stm32/bluepill2/build/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc_ex.c.obj" \
@@ -208,16 +254,20 @@ bluepill2_EXTERNAL_OBJECTS = \
 "/mnt/c/Users/consp/stm32/bluepill2/build/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_exti.c.obj"
 
 bluepill2.elf: CMakeFiles/bluepill2.dir/Core/Src/main.c.obj
-bluepill2.elf: CMakeFiles/bluepill2.dir/Core/Src/gpio.c.obj
-bluepill2.elf: CMakeFiles/bluepill2.dir/Core/Src/spi.c.obj
 bluepill2.elf: CMakeFiles/bluepill2.dir/Core/Src/stm32f1xx_it.c.obj
+bluepill2.elf: CMakeFiles/bluepill2.dir/Core/Src/hcsr04.c.obj
+bluepill2.elf: CMakeFiles/bluepill2.dir/Core/Src/uprintf.c.obj
+bluepill2.elf: CMakeFiles/bluepill2.dir/Core/Src/usart_stm32f103.c.obj
+bluepill2.elf: CMakeFiles/bluepill2.dir/Core/Src/gpio.c.obj
+bluepill2.elf: CMakeFiles/bluepill2.dir/Core/Src/tim.c.obj
 bluepill2.elf: CMakeFiles/bluepill2.dir/Core/Src/stm32f1xx_hal_msp.c.obj
 bluepill2.elf: CMakeFiles/bluepill2.dir/Core/Src/sysmem.c.obj
 bluepill2.elf: CMakeFiles/bluepill2.dir/Core/Src/syscalls.c.obj
 bluepill2.elf: CMakeFiles/bluepill2.dir/startup_stm32f103xb.s.obj
 bluepill2.elf: cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f1xx.c.obj
 bluepill2.elf: cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio_ex.c.obj
-bluepill2.elf: cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.c.obj
+bluepill2.elf: cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c.obj
+bluepill2.elf: cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.c.obj
 bluepill2.elf: cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.obj
 bluepill2.elf: cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj
 bluepill2.elf: cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc_ex.c.obj
@@ -230,7 +280,7 @@ bluepill2.elf: cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM3
 bluepill2.elf: cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_exti.c.obj
 bluepill2.elf: CMakeFiles/bluepill2.dir/build.make
 bluepill2.elf: CMakeFiles/bluepill2.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/mnt/c/Users/consp/stm32/bluepill2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Linking C executable bluepill2.elf"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/mnt/c/Users/consp/stm32/bluepill2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Linking C executable bluepill2.elf"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/bluepill2.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

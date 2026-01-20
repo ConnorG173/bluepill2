@@ -31,8 +31,32 @@ message("Build type: " ${CMAKE_BUILD_TYPE})
 # Enable CMake support for ASM and C languages
 enable_language(C ASM)
 
+set(APP_SOURCES
+    Core/Src/main.c
+    Core/Src/stm32f1xx_it.c
+    Core/Src/hcsr04.c
+    Core/Src/uprintf.c
+    Core/Src/usart_stm32f103.c
+    Core/Src/timstepper.c
+)
+
 # Create an executable object type
-add_executable(${CMAKE_PROJECT_NAME})
+add_executable(${CMAKE_PROJECT_NAME}
+    ${APP_SOURCES}
+)
+
+target_compile_options(bluepill2 PRIVATE
+    -mcpu=cortex-m3
+    -mthumb
+    -mfloat-abi=soft
+    -ffreestanding
+)
+
+target_link_options(bluepill2 PRIVATE
+    -mcpu=cortex-m3
+    -mthumb
+)
+
 
 # Add STM32CubeMX generated sources
 add_subdirectory(cmake/stm32cubemx)

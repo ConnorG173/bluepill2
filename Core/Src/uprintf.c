@@ -85,6 +85,45 @@ int push_hex(usart_t* u, ui32 num, bool is_upper)
     return totalpushed;
 }
 
+int push_ptr(usart_t* u, void* ptr, bool is_upper)
+{
+    ui32 addr = (ui32)(uintptr_t)ptr; //reinterpret cast to uintptr, then to ui32 (stm32 is 32 bits)
+    return push_hex(u, addr, is_upper);
+}
+
+int push_double(usart_t* u, double d, const int prec)
+{
+    int totalpushed = 0;
+    if (!(d < 4,294,967,296.0)) { return push_string(u, "HUGE_DOUBLE"); } //Cant print more than a uint32 for now
+    if (d < 0) { totalpushed += push_char(u, '-'); d = -d; }
+    ui32 prec_multi = 1;
+    for (int i = 0; i < prec; i++)
+    {
+        prec_multi *= 10;
+    }
+    ui32 int_part = (ui32)d;
+    ui32 decimal_part = (ui32)(prec_multi * (d - (double)int_part) + 0.5);
+    if (decimal_part == prec_multi) // Handle Carry from Rounding
+    {
+    int_part += 1;
+    decimal_part = 0;
+    }
+    if (prec == 0) { totalpushed += push_uint32(u, int_part); return totalpushed;}
+
+    totalpushed += push_uint32(u, int_part);
+    totalpushed += push_char(u, '.');
+
+    prec_multi /= 10;
+    for (int i = 0; i < prec; i++)
+    {
+        int digit = decimal_part / prec_multi;
+        totalpushed += push_char(u, '0' + digit);
+        decimal_part -= digit * prec_multi;
+        prec_multi /= 10;
+    }
+    return totalpushed;
+}
+
 int handle_format_spec(char specifier, usart_t* u, va_list args)
 {
     switch (specifier)
@@ -116,6 +155,10 @@ int handle_format_spec(char specifier, usart_t* u, va_list args)
         case ('%'):
         {
             return push_char(u, '%');
+        }
+        case ('f'):
+        {
+            return push_double(u, va_arg(args, double), 6);
         }
         default:
         {

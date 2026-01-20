@@ -1,49 +1,73 @@
 [
 {
   "directory": "/mnt/c/Users/consp/stm32/bluepill2/build/Debug",
-  "command": "/usr/bin/arm-none-eabi-gcc -DDEBUG -DSTM32F103xB -DUSE_HAL_DRIVER -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Core/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/bluepill2.dir/Core/Src/main.c.obj -c /mnt/c/Users/consp/stm32/bluepill2/Core/Src/main.c",
+  "command": "/usr/bin/arm-none-eabi-gcc -DDEBUG -DSTM32F103xB -DUSE_HAL_DRIVER -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Core/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -ffreestanding -o CMakeFiles/bluepill2.dir/Core/Src/main.c.obj -c /mnt/c/Users/consp/stm32/bluepill2/Core/Src/main.c",
   "file": "/mnt/c/Users/consp/stm32/bluepill2/Core/Src/main.c",
   "output": "CMakeFiles/bluepill2.dir/Core/Src/main.c.obj"
 },
 {
   "directory": "/mnt/c/Users/consp/stm32/bluepill2/build/Debug",
-  "command": "/usr/bin/arm-none-eabi-gcc -DDEBUG -DSTM32F103xB -DUSE_HAL_DRIVER -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Core/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/bluepill2.dir/Core/Src/gpio.c.obj -c /mnt/c/Users/consp/stm32/bluepill2/Core/Src/gpio.c",
-  "file": "/mnt/c/Users/consp/stm32/bluepill2/Core/Src/gpio.c",
-  "output": "CMakeFiles/bluepill2.dir/Core/Src/gpio.c.obj"
-},
-{
-  "directory": "/mnt/c/Users/consp/stm32/bluepill2/build/Debug",
-  "command": "/usr/bin/arm-none-eabi-gcc -DDEBUG -DSTM32F103xB -DUSE_HAL_DRIVER -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Core/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/bluepill2.dir/Core/Src/spi.c.obj -c /mnt/c/Users/consp/stm32/bluepill2/Core/Src/spi.c",
-  "file": "/mnt/c/Users/consp/stm32/bluepill2/Core/Src/spi.c",
-  "output": "CMakeFiles/bluepill2.dir/Core/Src/spi.c.obj"
-},
-{
-  "directory": "/mnt/c/Users/consp/stm32/bluepill2/build/Debug",
-  "command": "/usr/bin/arm-none-eabi-gcc -DDEBUG -DSTM32F103xB -DUSE_HAL_DRIVER -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Core/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/bluepill2.dir/Core/Src/stm32f1xx_it.c.obj -c /mnt/c/Users/consp/stm32/bluepill2/Core/Src/stm32f1xx_it.c",
+  "command": "/usr/bin/arm-none-eabi-gcc -DDEBUG -DSTM32F103xB -DUSE_HAL_DRIVER -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Core/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -ffreestanding -o CMakeFiles/bluepill2.dir/Core/Src/stm32f1xx_it.c.obj -c /mnt/c/Users/consp/stm32/bluepill2/Core/Src/stm32f1xx_it.c",
   "file": "/mnt/c/Users/consp/stm32/bluepill2/Core/Src/stm32f1xx_it.c",
   "output": "CMakeFiles/bluepill2.dir/Core/Src/stm32f1xx_it.c.obj"
 },
 {
   "directory": "/mnt/c/Users/consp/stm32/bluepill2/build/Debug",
-  "command": "/usr/bin/arm-none-eabi-gcc -DDEBUG -DSTM32F103xB -DUSE_HAL_DRIVER -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Core/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/bluepill2.dir/Core/Src/stm32f1xx_hal_msp.c.obj -c /mnt/c/Users/consp/stm32/bluepill2/Core/Src/stm32f1xx_hal_msp.c",
+  "command": "/usr/bin/arm-none-eabi-gcc -DDEBUG -DSTM32F103xB -DUSE_HAL_DRIVER -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Core/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -ffreestanding -o CMakeFiles/bluepill2.dir/Core/Src/hcsr04.c.obj -c /mnt/c/Users/consp/stm32/bluepill2/Core/Src/hcsr04.c",
+  "file": "/mnt/c/Users/consp/stm32/bluepill2/Core/Src/hcsr04.c",
+  "output": "CMakeFiles/bluepill2.dir/Core/Src/hcsr04.c.obj"
+},
+{
+  "directory": "/mnt/c/Users/consp/stm32/bluepill2/build/Debug",
+  "command": "/usr/bin/arm-none-eabi-gcc -DDEBUG -DSTM32F103xB -DUSE_HAL_DRIVER -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Core/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -ffreestanding -o CMakeFiles/bluepill2.dir/Core/Src/uprintf.c.obj -c /mnt/c/Users/consp/stm32/bluepill2/Core/Src/uprintf.c",
+  "file": "/mnt/c/Users/consp/stm32/bluepill2/Core/Src/uprintf.c",
+  "output": "CMakeFiles/bluepill2.dir/Core/Src/uprintf.c.obj"
+},
+{
+  "directory": "/mnt/c/Users/consp/stm32/bluepill2/build/Debug",
+  "command": "/usr/bin/arm-none-eabi-gcc -DDEBUG -DSTM32F103xB -DUSE_HAL_DRIVER -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Core/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -ffreestanding -o CMakeFiles/bluepill2.dir/Core/Src/usart_stm32f103.c.obj -c /mnt/c/Users/consp/stm32/bluepill2/Core/Src/usart_stm32f103.c",
+  "file": "/mnt/c/Users/consp/stm32/bluepill2/Core/Src/usart_stm32f103.c",
+  "output": "CMakeFiles/bluepill2.dir/Core/Src/usart_stm32f103.c.obj"
+},
+{
+  "directory": "/mnt/c/Users/consp/stm32/bluepill2/build/Debug",
+  "command": "/usr/bin/arm-none-eabi-gcc -DDEBUG -DSTM32F103xB -DUSE_HAL_DRIVER -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Core/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -ffreestanding -o CMakeFiles/bluepill2.dir/Core/Src/timstepper.c.obj -c /mnt/c/Users/consp/stm32/bluepill2/Core/Src/timstepper.c",
+  "file": "/mnt/c/Users/consp/stm32/bluepill2/Core/Src/timstepper.c",
+  "output": "CMakeFiles/bluepill2.dir/Core/Src/timstepper.c.obj"
+},
+{
+  "directory": "/mnt/c/Users/consp/stm32/bluepill2/build/Debug",
+  "command": "/usr/bin/arm-none-eabi-gcc -DDEBUG -DSTM32F103xB -DUSE_HAL_DRIVER -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Core/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -ffreestanding -o CMakeFiles/bluepill2.dir/Core/Src/gpio.c.obj -c /mnt/c/Users/consp/stm32/bluepill2/Core/Src/gpio.c",
+  "file": "/mnt/c/Users/consp/stm32/bluepill2/Core/Src/gpio.c",
+  "output": "CMakeFiles/bluepill2.dir/Core/Src/gpio.c.obj"
+},
+{
+  "directory": "/mnt/c/Users/consp/stm32/bluepill2/build/Debug",
+  "command": "/usr/bin/arm-none-eabi-gcc -DDEBUG -DSTM32F103xB -DUSE_HAL_DRIVER -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Core/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -ffreestanding -o CMakeFiles/bluepill2.dir/Core/Src/tim.c.obj -c /mnt/c/Users/consp/stm32/bluepill2/Core/Src/tim.c",
+  "file": "/mnt/c/Users/consp/stm32/bluepill2/Core/Src/tim.c",
+  "output": "CMakeFiles/bluepill2.dir/Core/Src/tim.c.obj"
+},
+{
+  "directory": "/mnt/c/Users/consp/stm32/bluepill2/build/Debug",
+  "command": "/usr/bin/arm-none-eabi-gcc -DDEBUG -DSTM32F103xB -DUSE_HAL_DRIVER -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Core/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -ffreestanding -o CMakeFiles/bluepill2.dir/Core/Src/stm32f1xx_hal_msp.c.obj -c /mnt/c/Users/consp/stm32/bluepill2/Core/Src/stm32f1xx_hal_msp.c",
   "file": "/mnt/c/Users/consp/stm32/bluepill2/Core/Src/stm32f1xx_hal_msp.c",
   "output": "CMakeFiles/bluepill2.dir/Core/Src/stm32f1xx_hal_msp.c.obj"
 },
 {
   "directory": "/mnt/c/Users/consp/stm32/bluepill2/build/Debug",
-  "command": "/usr/bin/arm-none-eabi-gcc -DDEBUG -DSTM32F103xB -DUSE_HAL_DRIVER -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Core/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/bluepill2.dir/Core/Src/sysmem.c.obj -c /mnt/c/Users/consp/stm32/bluepill2/Core/Src/sysmem.c",
+  "command": "/usr/bin/arm-none-eabi-gcc -DDEBUG -DSTM32F103xB -DUSE_HAL_DRIVER -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Core/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -ffreestanding -o CMakeFiles/bluepill2.dir/Core/Src/sysmem.c.obj -c /mnt/c/Users/consp/stm32/bluepill2/Core/Src/sysmem.c",
   "file": "/mnt/c/Users/consp/stm32/bluepill2/Core/Src/sysmem.c",
   "output": "CMakeFiles/bluepill2.dir/Core/Src/sysmem.c.obj"
 },
 {
   "directory": "/mnt/c/Users/consp/stm32/bluepill2/build/Debug",
-  "command": "/usr/bin/arm-none-eabi-gcc -DDEBUG -DSTM32F103xB -DUSE_HAL_DRIVER -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Core/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/bluepill2.dir/Core/Src/syscalls.c.obj -c /mnt/c/Users/consp/stm32/bluepill2/Core/Src/syscalls.c",
+  "command": "/usr/bin/arm-none-eabi-gcc -DDEBUG -DSTM32F103xB -DUSE_HAL_DRIVER -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Core/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -ffreestanding -o CMakeFiles/bluepill2.dir/Core/Src/syscalls.c.obj -c /mnt/c/Users/consp/stm32/bluepill2/Core/Src/syscalls.c",
   "file": "/mnt/c/Users/consp/stm32/bluepill2/Core/Src/syscalls.c",
   "output": "CMakeFiles/bluepill2.dir/Core/Src/syscalls.c.obj"
 },
 {
   "directory": "/mnt/c/Users/consp/stm32/bluepill2/build/Debug",
-  "command": "/usr/bin/arm-none-eabi-gcc -DDEBUG -DSTM32F103xB -DUSE_HAL_DRIVER -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Core/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Include -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -x assembler-with-cpp -MMD -MP -g -o CMakeFiles/bluepill2.dir/startup_stm32f103xb.s.obj -c /mnt/c/Users/consp/stm32/bluepill2/startup_stm32f103xb.s",
+  "command": "/usr/bin/arm-none-eabi-gcc -DDEBUG -DSTM32F103xB -DUSE_HAL_DRIVER -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Core/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Include -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -x assembler-with-cpp -MMD -MP -g -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -ffreestanding -o CMakeFiles/bluepill2.dir/startup_stm32f103xb.s.obj -c /mnt/c/Users/consp/stm32/bluepill2/startup_stm32f103xb.s",
   "file": "/mnt/c/Users/consp/stm32/bluepill2/startup_stm32f103xb.s",
   "output": "CMakeFiles/bluepill2.dir/startup_stm32f103xb.s.obj"
 },
@@ -61,9 +85,15 @@
 },
 {
   "directory": "/mnt/c/Users/consp/stm32/bluepill2/build/Debug",
-  "command": "/usr/bin/arm-none-eabi-gcc -DDEBUG -DSTM32F103xB -DUSE_HAL_DRIVER -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Core/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.c.obj -c /mnt/c/Users/consp/stm32/bluepill2/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.c",
-  "file": "/mnt/c/Users/consp/stm32/bluepill2/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.c",
-  "output": "cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.c.obj"
+  "command": "/usr/bin/arm-none-eabi-gcc -DDEBUG -DSTM32F103xB -DUSE_HAL_DRIVER -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Core/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c.obj -c /mnt/c/Users/consp/stm32/bluepill2/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c",
+  "file": "/mnt/c/Users/consp/stm32/bluepill2/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c",
+  "output": "cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c.obj"
+},
+{
+  "directory": "/mnt/c/Users/consp/stm32/bluepill2/build/Debug",
+  "command": "/usr/bin/arm-none-eabi-gcc -DDEBUG -DSTM32F103xB -DUSE_HAL_DRIVER -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Core/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.c.obj -c /mnt/c/Users/consp/stm32/bluepill2/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.c",
+  "file": "/mnt/c/Users/consp/stm32/bluepill2/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.c",
+  "output": "cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.c.obj"
 },
 {
   "directory": "/mnt/c/Users/consp/stm32/bluepill2/build/Debug",

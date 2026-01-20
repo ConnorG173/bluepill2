@@ -98,12 +98,12 @@ cmake/stm32cubemx/clean: cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/clean
 CMakeFiles/bluepill2.dir/all: cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/bluepill2.dir/build.make CMakeFiles/bluepill2.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/bluepill2.dir/build.make CMakeFiles/bluepill2.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/mnt/c/Users/consp/stm32/bluepill2/build/CMakeFiles --progress-num=14,15,16,17,18,19,20,21,22 "Built target bluepill2"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/mnt/c/Users/consp/stm32/bluepill2/build/CMakeFiles --progress-num=15,16,17,18,19,20,21,22,23,24,25,26 "Built target bluepill2"
 .PHONY : CMakeFiles/bluepill2.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/bluepill2.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /mnt/c/Users/consp/stm32/bluepill2/build/CMakeFiles 22
+	$(CMAKE_COMMAND) -E cmake_progress_start /mnt/c/Users/consp/stm32/bluepill2/build/CMakeFiles 26
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/bluepill2.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /mnt/c/Users/consp/stm32/bluepill2/build/CMakeFiles 0
 .PHONY : CMakeFiles/bluepill2.dir/rule
@@ -124,12 +124,12 @@ CMakeFiles/bluepill2.dir/clean:
 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/all:
 	$(MAKE) $(MAKESILENT) -f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/build.make cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/depend
 	$(MAKE) $(MAKESILENT) -f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/build.make cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/mnt/c/Users/consp/stm32/bluepill2/build/CMakeFiles --progress-num=1,2,3,4,5,6,7,8,9,10,11,12,13 "Built target STM32_Drivers"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/mnt/c/Users/consp/stm32/bluepill2/build/CMakeFiles --progress-num=1,2,3,4,5,6,7,8,9,10,11,12,13,14 "Built target STM32_Drivers"
 .PHONY : cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/all
 
 # Build rule for subdir invocation for target.
 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /mnt/c/Users/consp/stm32/bluepill2/build/CMakeFiles 13
+	$(CMAKE_COMMAND) -E cmake_progress_start /mnt/c/Users/consp/stm32/bluepill2/build/CMakeFiles 14
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /mnt/c/Users/consp/stm32/bluepill2/build/CMakeFiles 0
 .PHONY : cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/rule

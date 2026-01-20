@@ -31,12 +31,15 @@ set(CMAKE_ASM_TARGET_INCLUDE_PATH
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/mnt/c/Users/consp/stm32/bluepill2/Core/Src/gpio.c" "CMakeFiles/bluepill2.dir/Core/Src/gpio.c.obj" "gcc" "CMakeFiles/bluepill2.dir/Core/Src/gpio.c.obj.d"
+  "/mnt/c/Users/consp/stm32/bluepill2/Core/Src/hcsr04.c" "CMakeFiles/bluepill2.dir/Core/Src/hcsr04.c.obj" "gcc" "CMakeFiles/bluepill2.dir/Core/Src/hcsr04.c.obj.d"
   "/mnt/c/Users/consp/stm32/bluepill2/Core/Src/main.c" "CMakeFiles/bluepill2.dir/Core/Src/main.c.obj" "gcc" "CMakeFiles/bluepill2.dir/Core/Src/main.c.obj.d"
-  "/mnt/c/Users/consp/stm32/bluepill2/Core/Src/spi.c" "CMakeFiles/bluepill2.dir/Core/Src/spi.c.obj" "gcc" "CMakeFiles/bluepill2.dir/Core/Src/spi.c.obj.d"
   "/mnt/c/Users/consp/stm32/bluepill2/Core/Src/stm32f1xx_hal_msp.c" "CMakeFiles/bluepill2.dir/Core/Src/stm32f1xx_hal_msp.c.obj" "gcc" "CMakeFiles/bluepill2.dir/Core/Src/stm32f1xx_hal_msp.c.obj.d"
   "/mnt/c/Users/consp/stm32/bluepill2/Core/Src/stm32f1xx_it.c" "CMakeFiles/bluepill2.dir/Core/Src/stm32f1xx_it.c.obj" "gcc" "CMakeFiles/bluepill2.dir/Core/Src/stm32f1xx_it.c.obj.d"
   "/mnt/c/Users/consp/stm32/bluepill2/Core/Src/syscalls.c" "CMakeFiles/bluepill2.dir/Core/Src/syscalls.c.obj" "gcc" "CMakeFiles/bluepill2.dir/Core/Src/syscalls.c.obj.d"
   "/mnt/c/Users/consp/stm32/bluepill2/Core/Src/sysmem.c" "CMakeFiles/bluepill2.dir/Core/Src/sysmem.c.obj" "gcc" "CMakeFiles/bluepill2.dir/Core/Src/sysmem.c.obj.d"
+  "/mnt/c/Users/consp/stm32/bluepill2/Core/Src/tim.c" "CMakeFiles/bluepill2.dir/Core/Src/tim.c.obj" "gcc" "CMakeFiles/bluepill2.dir/Core/Src/tim.c.obj.d"
+  "/mnt/c/Users/consp/stm32/bluepill2/Core/Src/uprintf.c" "CMakeFiles/bluepill2.dir/Core/Src/uprintf.c.obj" "gcc" "CMakeFiles/bluepill2.dir/Core/Src/uprintf.c.obj.d"
+  "/mnt/c/Users/consp/stm32/bluepill2/Core/Src/usart_stm32f103.c" "CMakeFiles/bluepill2.dir/Core/Src/usart_stm32f103.c.obj" "gcc" "CMakeFiles/bluepill2.dir/Core/Src/usart_stm32f103.c.obj.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

@@ -1,13 +1,11 @@
-#ifndef ADDRESSABLE_USART_H
-#define ADDRESSABLE_USART_H
-
 
 #ifndef USART_STM32F103_H
 #define USART_STM32F103_H
 
+#include "main.h"
+#include "cgstd.h"
 #include <stdarg.h>
 #include <stdio.h>
-#include "cgstd.h"
 
 #define USART_BUFFER8_SIZE 128U // size in bytes = USART_BUFFER8_SIZE * sizeof(ui8) bytes
 #define USART_BUFFER9_SIZE 128U // size in bytes = USART_BUFFER9_SIZE * sizeof(ui16) bytes
@@ -71,9 +69,5 @@ bool rx_buffer_full(usart_t* u);
 
 bool usart_tx_push(usart_t* u, ui16 data);
 bool usart_rx_pop(usart_t* u, ui16* output);
-
-#endif
-
-
 
 #endif

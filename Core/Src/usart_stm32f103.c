@@ -1,5 +1,5 @@
 
-#include "adressable_usart.h"
+#include "usart_stm32f103.h"
 
 
 // Declare usart objects
@@ -84,10 +84,10 @@ static void set_USART_BRR(USART_NUMBER usart_number, ui32 baud_rate)
     */
     ui32 pclk = 1;
     if (usart_number == USART_1) {
-        pclk = get_pclk2();
+        pclk = HAL_RCC_GetPCLK2Freq();
     }
     else {
-        pclk = get_pclk1();
+        pclk = HAL_RCC_GetPCLK1Freq();
     }
     ui32 USART_DIV = (pclk + baud_rate/2) / baud_rate; //The fixed point shift will do the /16 for us
     switch (usart_number)

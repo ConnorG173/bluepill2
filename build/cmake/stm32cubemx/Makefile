@@ -418,29 +418,53 @@ __/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc_ex.c.s:
 	cd /mnt/c/Users/consp/stm32/bluepill2/build && $(MAKE) $(MAKESILENT) -f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/build.make cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc_ex.c.s
 .PHONY : __/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc_ex.c.s
 
-__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.obj: __/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.c.obj
-.PHONY : __/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.obj
+__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.obj: __/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c.obj
+.PHONY : __/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.obj
 
 # target to build an object file
-__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.c.obj:
-	cd /mnt/c/Users/consp/stm32/bluepill2/build && $(MAKE) $(MAKESILENT) -f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/build.make cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.c.obj
-.PHONY : __/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.c.obj
+__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c.obj:
+	cd /mnt/c/Users/consp/stm32/bluepill2/build && $(MAKE) $(MAKESILENT) -f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/build.make cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c.obj
+.PHONY : __/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c.obj
 
-__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.i: __/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.c.i
-.PHONY : __/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.i
+__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.i: __/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c.i
+.PHONY : __/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.i
 
 # target to preprocess a source file
-__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.c.i:
-	cd /mnt/c/Users/consp/stm32/bluepill2/build && $(MAKE) $(MAKESILENT) -f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/build.make cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.c.i
-.PHONY : __/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.c.i
+__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c.i:
+	cd /mnt/c/Users/consp/stm32/bluepill2/build && $(MAKE) $(MAKESILENT) -f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/build.make cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c.i
+.PHONY : __/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c.i
 
-__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.s: __/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.c.s
-.PHONY : __/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.s
+__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.s: __/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c.s
+.PHONY : __/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.s
 
 # target to generate assembly for a file
-__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.c.s:
-	cd /mnt/c/Users/consp/stm32/bluepill2/build && $(MAKE) $(MAKESILENT) -f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/build.make cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.c.s
-.PHONY : __/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.c.s
+__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c.s:
+	cd /mnt/c/Users/consp/stm32/bluepill2/build && $(MAKE) $(MAKESILENT) -f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/build.make cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c.s
+.PHONY : __/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c.s
+
+__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.obj: __/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.c.obj
+.PHONY : __/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.obj
+
+# target to build an object file
+__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.c.obj:
+	cd /mnt/c/Users/consp/stm32/bluepill2/build && $(MAKE) $(MAKESILENT) -f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/build.make cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.c.obj
+.PHONY : __/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.c.obj
+
+__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.i: __/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.c.i
+.PHONY : __/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.i
+
+# target to preprocess a source file
+__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.c.i:
+	cd /mnt/c/Users/consp/stm32/bluepill2/build && $(MAKE) $(MAKESILENT) -f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/build.make cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.c.i
+.PHONY : __/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.c.i
+
+__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.s: __/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.c.s
+.PHONY : __/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.s
+
+# target to generate assembly for a file
+__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.c.s:
+	cd /mnt/c/Users/consp/stm32/bluepill2/build && $(MAKE) $(MAKESILENT) -f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/build.make cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.c.s
+.PHONY : __/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.c.s
 
 # Help Target
 help:
@@ -487,9 +511,12 @@ help:
 	@echo "... __/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc_ex.obj"
 	@echo "... __/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc_ex.i"
 	@echo "... __/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc_ex.s"
-	@echo "... __/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.obj"
-	@echo "... __/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.i"
-	@echo "... __/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.s"
+	@echo "... __/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.obj"
+	@echo "... __/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.i"
+	@echo "... __/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.s"
+	@echo "... __/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.obj"
+	@echo "... __/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.i"
+	@echo "... __/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.s"
 .PHONY : help
 
 

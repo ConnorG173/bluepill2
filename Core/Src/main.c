@@ -18,12 +18,16 @@
 /* USER CODE END Header */
 /* Includes ------------------------------------------------------------------*/
 #include "main.h"
-#include "spi.h"
+#include "tim.h"
 #include "gpio.h"
 
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
 #include "cgstd.h"
+#include "hcsr04.h"
+#include "uprintf.h"
+#include "usart_stm32f103.h"
+#include "timstepper.h"
 
 /* USER CODE END Includes */
 
@@ -35,6 +39,8 @@
 
 /* Private define ------------------------------------------------------------*/
 /* USER CODE BEGIN PD */
+#define LOOPTIME_MS 1U
+#define LOOPFREQ_HZ 1000U/LOOPTIME_MS
 
 /* USER CODE END PD */
 
@@ -57,30 +63,18 @@ void SystemClock_Config(void);
 
 /* Private user code ---------------------------------------------------------*/
 /* USER CODE BEGIN 0 */
-void hc595_write(uint8_t data)
+float clamp(float f, float lower, float upper)
 {
-    HAL_GPIO_WritePin(GPIOA, GPIO_PIN_4, GPIO_PIN_RESET);
-
-    HAL_SPI_Transmit(&hspi1, &data, 1, HAL_MAX_DELAY);
-
-    HAL_GPIO_WritePin(GPIOA, GPIO_PIN_4, GPIO_PIN_SET);
-    HAL_GPIO_WritePin(GPIOA, GPIO_PIN_4, GPIO_PIN_RESET);
+  if (f > upper) {return upper;}
+  else if (f < lower) {return lower;}
+  return f;
 }
 
-static const uint8_t seg_lut[10] = {
-    0x3F, 0x06, 0x5B, 0x4F, 0x66,
-    0x6D, 0x7D, 0x07, 0x7F, 0x6F
-};
-
-void display_digit(uint8_t d)
+float calc_scale_factor(float start1, float end1, float start2, float end2)
 {
-    if (d < 10)
-        hc595_write(seg_lut[d]);
+  return (end2 - start2)/(end1 - start1);
 }
 
-unsigned long get_seconds(void) {
-  return HAL_GetTick() / 1000;
-}
 /* USER CODE END 0 */
 
 /**
@@ -112,24 +106,31 @@ int main(void)
 
   /* Initialize all configured peripherals */
   MX_GPIO_Init();
-  MX_SPI1_Init();
+  MX_TIM1_Init();
+  MX_TIM2_Init();
+  MX_TIM3_Init();
   /* USER CODE BEGIN 2 */
-
+  HAL_TIM_Base_Start(&htim1);
+  HAL_TIM_IC_Start_IT(&htim1, TIM_CHANNEL_1);
+  HAL_TIM_Base_Start(&htim3);
+  usart_config(usart1, LENGTH8B, 115200, false, false, false);
+  float distance;
+  set_vel_steps_per_sec(25.0);
+  stepper_start();
+  float scalefactor = calc_scale_factor(3.0, 25.0, -300.0, 300.0);
   /* USER CODE END 2 */
 
   /* Infinite loop */
   /* USER CODE BEGIN WHILE */
-  unsigned long prev = get_seconds();
+  HAL_Delay(500);
   while (1)
   {
-
-    unsigned long now = get_seconds();
-    if (now > prev)
-    {
-      display_digit(now % 10);
-      prev = now;
-    }
-
+    update_hcsr04_distance();
+    HAL_Delay(80);
+    distance = get_hcsr04_distance_cm();
+    HAL_Delay(20);
+    float sps = clamp(scalefactor * (distance - 14.0), -300.0, 300.0);
+    set_vel_steps_per_sec(sps);
   }
     /* USER CODE END WHILE */
 
@@ -150,10 +151,13 @@ void SystemClock_Config(void)
   /** Initializes the RCC Oscillators according to the specified parameters
   * in the RCC_OscInitTypeDef structure.
   */
-  RCC_OscInitStruct.OscillatorType = RCC_OSCILLATORTYPE_HSI;
+  RCC_OscInitStruct.OscillatorType = RCC_OSCILLATORTYPE_HSE;
+  RCC_OscInitStruct.HSEState = RCC_HSE_ON;
+  RCC_OscInitStruct.HSEPredivValue = RCC_HSE_PREDIV_DIV1;
   RCC_OscInitStruct.HSIState = RCC_HSI_ON;
-  RCC_OscInitStruct.HSICalibrationValue = RCC_HSICALIBRATION_DEFAULT;
-  RCC_OscInitStruct.PLL.PLLState = RCC_PLL_NONE;
+  RCC_OscInitStruct.PLL.PLLState = RCC_PLL_ON;
+  RCC_OscInitStruct.PLL.PLLSource = RCC_PLLSOURCE_HSE;
+  RCC_OscInitStruct.PLL.PLLMUL = RCC_PLL_MUL9;
   if (HAL_RCC_OscConfig(&RCC_OscInitStruct) != HAL_OK)
   {
     Error_Handler();
@@ -163,12 +167,12 @@ void SystemClock_Config(void)
   */
   RCC_ClkInitStruct.ClockType = RCC_CLOCKTYPE_HCLK|RCC_CLOCKTYPE_SYSCLK
                               |RCC_CLOCKTYPE_PCLK1|RCC_CLOCKTYPE_PCLK2;
-  RCC_ClkInitStruct.SYSCLKSource = RCC_SYSCLKSOURCE_HSI;
+  RCC_ClkInitStruct.SYSCLKSource = RCC_SYSCLKSOURCE_PLLCLK;
   RCC_ClkInitStruct.AHBCLKDivider = RCC_SYSCLK_DIV1;
-  RCC_ClkInitStruct.APB1CLKDivider = RCC_HCLK_DIV1;
+  RCC_ClkInitStruct.APB1CLKDivider = RCC_HCLK_DIV2;
   RCC_ClkInitStruct.APB2CLKDivider = RCC_HCLK_DIV1;
 
-  if (HAL_RCC_ClockConfig(&RCC_ClkInitStruct, FLASH_LATENCY_0) != HAL_OK)
+  if (HAL_RCC_ClockConfig(&RCC_ClkInitStruct, FLASH_LATENCY_2) != HAL_OK)
   {
     Error_Handler();
   }

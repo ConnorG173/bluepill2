@@ -166,6 +166,30 @@ Core/Src/gpio.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/bluepill2.dir/build.make CMakeFiles/bluepill2.dir/Core/Src/gpio.c.s
 .PHONY : Core/Src/gpio.c.s
 
+Core/Src/hcsr04.obj: Core/Src/hcsr04.c.obj
+.PHONY : Core/Src/hcsr04.obj
+
+# target to build an object file
+Core/Src/hcsr04.c.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bluepill2.dir/build.make CMakeFiles/bluepill2.dir/Core/Src/hcsr04.c.obj
+.PHONY : Core/Src/hcsr04.c.obj
+
+Core/Src/hcsr04.i: Core/Src/hcsr04.c.i
+.PHONY : Core/Src/hcsr04.i
+
+# target to preprocess a source file
+Core/Src/hcsr04.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bluepill2.dir/build.make CMakeFiles/bluepill2.dir/Core/Src/hcsr04.c.i
+.PHONY : Core/Src/hcsr04.c.i
+
+Core/Src/hcsr04.s: Core/Src/hcsr04.c.s
+.PHONY : Core/Src/hcsr04.s
+
+# target to generate assembly for a file
+Core/Src/hcsr04.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bluepill2.dir/build.make CMakeFiles/bluepill2.dir/Core/Src/hcsr04.c.s
+.PHONY : Core/Src/hcsr04.c.s
+
 Core/Src/main.obj: Core/Src/main.c.obj
 .PHONY : Core/Src/main.obj
 
@@ -189,30 +213,6 @@ Core/Src/main.s: Core/Src/main.c.s
 Core/Src/main.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/bluepill2.dir/build.make CMakeFiles/bluepill2.dir/Core/Src/main.c.s
 .PHONY : Core/Src/main.c.s
-
-Core/Src/spi.obj: Core/Src/spi.c.obj
-.PHONY : Core/Src/spi.obj
-
-# target to build an object file
-Core/Src/spi.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/bluepill2.dir/build.make CMakeFiles/bluepill2.dir/Core/Src/spi.c.obj
-.PHONY : Core/Src/spi.c.obj
-
-Core/Src/spi.i: Core/Src/spi.c.i
-.PHONY : Core/Src/spi.i
-
-# target to preprocess a source file
-Core/Src/spi.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/bluepill2.dir/build.make CMakeFiles/bluepill2.dir/Core/Src/spi.c.i
-.PHONY : Core/Src/spi.c.i
-
-Core/Src/spi.s: Core/Src/spi.c.s
-.PHONY : Core/Src/spi.s
-
-# target to generate assembly for a file
-Core/Src/spi.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/bluepill2.dir/build.make CMakeFiles/bluepill2.dir/Core/Src/spi.c.s
-.PHONY : Core/Src/spi.c.s
 
 Core/Src/stm32f1xx_hal_msp.obj: Core/Src/stm32f1xx_hal_msp.c.obj
 .PHONY : Core/Src/stm32f1xx_hal_msp.obj
@@ -310,6 +310,78 @@ Core/Src/sysmem.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/bluepill2.dir/build.make CMakeFiles/bluepill2.dir/Core/Src/sysmem.c.s
 .PHONY : Core/Src/sysmem.c.s
 
+Core/Src/tim.obj: Core/Src/tim.c.obj
+.PHONY : Core/Src/tim.obj
+
+# target to build an object file
+Core/Src/tim.c.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bluepill2.dir/build.make CMakeFiles/bluepill2.dir/Core/Src/tim.c.obj
+.PHONY : Core/Src/tim.c.obj
+
+Core/Src/tim.i: Core/Src/tim.c.i
+.PHONY : Core/Src/tim.i
+
+# target to preprocess a source file
+Core/Src/tim.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bluepill2.dir/build.make CMakeFiles/bluepill2.dir/Core/Src/tim.c.i
+.PHONY : Core/Src/tim.c.i
+
+Core/Src/tim.s: Core/Src/tim.c.s
+.PHONY : Core/Src/tim.s
+
+# target to generate assembly for a file
+Core/Src/tim.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bluepill2.dir/build.make CMakeFiles/bluepill2.dir/Core/Src/tim.c.s
+.PHONY : Core/Src/tim.c.s
+
+Core/Src/uprintf.obj: Core/Src/uprintf.c.obj
+.PHONY : Core/Src/uprintf.obj
+
+# target to build an object file
+Core/Src/uprintf.c.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bluepill2.dir/build.make CMakeFiles/bluepill2.dir/Core/Src/uprintf.c.obj
+.PHONY : Core/Src/uprintf.c.obj
+
+Core/Src/uprintf.i: Core/Src/uprintf.c.i
+.PHONY : Core/Src/uprintf.i
+
+# target to preprocess a source file
+Core/Src/uprintf.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bluepill2.dir/build.make CMakeFiles/bluepill2.dir/Core/Src/uprintf.c.i
+.PHONY : Core/Src/uprintf.c.i
+
+Core/Src/uprintf.s: Core/Src/uprintf.c.s
+.PHONY : Core/Src/uprintf.s
+
+# target to generate assembly for a file
+Core/Src/uprintf.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bluepill2.dir/build.make CMakeFiles/bluepill2.dir/Core/Src/uprintf.c.s
+.PHONY : Core/Src/uprintf.c.s
+
+Core/Src/usart_stm32f103.obj: Core/Src/usart_stm32f103.c.obj
+.PHONY : Core/Src/usart_stm32f103.obj
+
+# target to build an object file
+Core/Src/usart_stm32f103.c.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bluepill2.dir/build.make CMakeFiles/bluepill2.dir/Core/Src/usart_stm32f103.c.obj
+.PHONY : Core/Src/usart_stm32f103.c.obj
+
+Core/Src/usart_stm32f103.i: Core/Src/usart_stm32f103.c.i
+.PHONY : Core/Src/usart_stm32f103.i
+
+# target to preprocess a source file
+Core/Src/usart_stm32f103.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bluepill2.dir/build.make CMakeFiles/bluepill2.dir/Core/Src/usart_stm32f103.c.i
+.PHONY : Core/Src/usart_stm32f103.c.i
+
+Core/Src/usart_stm32f103.s: Core/Src/usart_stm32f103.c.s
+.PHONY : Core/Src/usart_stm32f103.s
+
+# target to generate assembly for a file
+Core/Src/usart_stm32f103.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bluepill2.dir/build.make CMakeFiles/bluepill2.dir/Core/Src/usart_stm32f103.c.s
+.PHONY : Core/Src/usart_stm32f103.c.s
+
 startup_stm32f103xb.obj: startup_stm32f103xb.s.obj
 .PHONY : startup_stm32f103xb.obj
 
@@ -331,12 +403,12 @@ help:
 	@echo "... Core/Src/gpio.obj"
 	@echo "... Core/Src/gpio.i"
 	@echo "... Core/Src/gpio.s"
+	@echo "... Core/Src/hcsr04.obj"
+	@echo "... Core/Src/hcsr04.i"
+	@echo "... Core/Src/hcsr04.s"
 	@echo "... Core/Src/main.obj"
 	@echo "... Core/Src/main.i"
 	@echo "... Core/Src/main.s"
-	@echo "... Core/Src/spi.obj"
-	@echo "... Core/Src/spi.i"
-	@echo "... Core/Src/spi.s"
 	@echo "... Core/Src/stm32f1xx_hal_msp.obj"
 	@echo "... Core/Src/stm32f1xx_hal_msp.i"
 	@echo "... Core/Src/stm32f1xx_hal_msp.s"
@@ -349,6 +421,15 @@ help:
 	@echo "... Core/Src/sysmem.obj"
 	@echo "... Core/Src/sysmem.i"
 	@echo "... Core/Src/sysmem.s"
+	@echo "... Core/Src/tim.obj"
+	@echo "... Core/Src/tim.i"
+	@echo "... Core/Src/tim.s"
+	@echo "... Core/Src/uprintf.obj"
+	@echo "... Core/Src/uprintf.i"
+	@echo "... Core/Src/uprintf.s"
+	@echo "... Core/Src/usart_stm32f103.obj"
+	@echo "... Core/Src/usart_stm32f103.i"
+	@echo "... Core/Src/usart_stm32f103.s"
 	@echo "... startup_stm32f103xb.obj"
 .PHONY : help
 

@@ -52,23 +52,7 @@ build cmake_object_order_depends_target_bluepill2: phony || cmake_object_order_d
 build CMakeFiles/bluepill2.dir/Core/Src/main.c.obj: C_COMPILER__bluepill2_unscanned_Debug /mnt/c/Users/consp/stm32/bluepill2/Core/Src/main.c || cmake_object_order_depends_target_bluepill2
   DEFINES = -DDEBUG -DSTM32F103xB -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles/bluepill2.dir/Core/Src/main.c.obj.d
-  FLAGS = -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11
-  INCLUDES = -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Core/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Include
-  OBJECT_DIR = CMakeFiles/bluepill2.dir
-  OBJECT_FILE_DIR = CMakeFiles/bluepill2.dir/Core/Src
-
-build CMakeFiles/bluepill2.dir/Core/Src/gpio.c.obj: C_COMPILER__bluepill2_unscanned_Debug /mnt/c/Users/consp/stm32/bluepill2/Core/Src/gpio.c || cmake_object_order_depends_target_bluepill2
-  DEFINES = -DDEBUG -DSTM32F103xB -DUSE_HAL_DRIVER
-  DEP_FILE = CMakeFiles/bluepill2.dir/Core/Src/gpio.c.obj.d
-  FLAGS = -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11
-  INCLUDES = -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Core/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Include
-  OBJECT_DIR = CMakeFiles/bluepill2.dir
-  OBJECT_FILE_DIR = CMakeFiles/bluepill2.dir/Core/Src
-
-build CMakeFiles/bluepill2.dir/Core/Src/spi.c.obj: C_COMPILER__bluepill2_unscanned_Debug /mnt/c/Users/consp/stm32/bluepill2/Core/Src/spi.c || cmake_object_order_depends_target_bluepill2
-  DEFINES = -DDEBUG -DSTM32F103xB -DUSE_HAL_DRIVER
-  DEP_FILE = CMakeFiles/bluepill2.dir/Core/Src/spi.c.obj.d
-  FLAGS = -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11
+  FLAGS = -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -ffreestanding
   INCLUDES = -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Core/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Include
   OBJECT_DIR = CMakeFiles/bluepill2.dir
   OBJECT_FILE_DIR = CMakeFiles/bluepill2.dir/Core/Src
@@ -76,7 +60,55 @@ build CMakeFiles/bluepill2.dir/Core/Src/spi.c.obj: C_COMPILER__bluepill2_unscann
 build CMakeFiles/bluepill2.dir/Core/Src/stm32f1xx_it.c.obj: C_COMPILER__bluepill2_unscanned_Debug /mnt/c/Users/consp/stm32/bluepill2/Core/Src/stm32f1xx_it.c || cmake_object_order_depends_target_bluepill2
   DEFINES = -DDEBUG -DSTM32F103xB -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles/bluepill2.dir/Core/Src/stm32f1xx_it.c.obj.d
-  FLAGS = -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11
+  FLAGS = -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -ffreestanding
+  INCLUDES = -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Core/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Include
+  OBJECT_DIR = CMakeFiles/bluepill2.dir
+  OBJECT_FILE_DIR = CMakeFiles/bluepill2.dir/Core/Src
+
+build CMakeFiles/bluepill2.dir/Core/Src/hcsr04.c.obj: C_COMPILER__bluepill2_unscanned_Debug /mnt/c/Users/consp/stm32/bluepill2/Core/Src/hcsr04.c || cmake_object_order_depends_target_bluepill2
+  DEFINES = -DDEBUG -DSTM32F103xB -DUSE_HAL_DRIVER
+  DEP_FILE = CMakeFiles/bluepill2.dir/Core/Src/hcsr04.c.obj.d
+  FLAGS = -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -ffreestanding
+  INCLUDES = -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Core/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Include
+  OBJECT_DIR = CMakeFiles/bluepill2.dir
+  OBJECT_FILE_DIR = CMakeFiles/bluepill2.dir/Core/Src
+
+build CMakeFiles/bluepill2.dir/Core/Src/uprintf.c.obj: C_COMPILER__bluepill2_unscanned_Debug /mnt/c/Users/consp/stm32/bluepill2/Core/Src/uprintf.c || cmake_object_order_depends_target_bluepill2
+  DEFINES = -DDEBUG -DSTM32F103xB -DUSE_HAL_DRIVER
+  DEP_FILE = CMakeFiles/bluepill2.dir/Core/Src/uprintf.c.obj.d
+  FLAGS = -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -ffreestanding
+  INCLUDES = -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Core/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Include
+  OBJECT_DIR = CMakeFiles/bluepill2.dir
+  OBJECT_FILE_DIR = CMakeFiles/bluepill2.dir/Core/Src
+
+build CMakeFiles/bluepill2.dir/Core/Src/usart_stm32f103.c.obj: C_COMPILER__bluepill2_unscanned_Debug /mnt/c/Users/consp/stm32/bluepill2/Core/Src/usart_stm32f103.c || cmake_object_order_depends_target_bluepill2
+  DEFINES = -DDEBUG -DSTM32F103xB -DUSE_HAL_DRIVER
+  DEP_FILE = CMakeFiles/bluepill2.dir/Core/Src/usart_stm32f103.c.obj.d
+  FLAGS = -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -ffreestanding
+  INCLUDES = -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Core/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Include
+  OBJECT_DIR = CMakeFiles/bluepill2.dir
+  OBJECT_FILE_DIR = CMakeFiles/bluepill2.dir/Core/Src
+
+build CMakeFiles/bluepill2.dir/Core/Src/timstepper.c.obj: C_COMPILER__bluepill2_unscanned_Debug /mnt/c/Users/consp/stm32/bluepill2/Core/Src/timstepper.c || cmake_object_order_depends_target_bluepill2
+  DEFINES = -DDEBUG -DSTM32F103xB -DUSE_HAL_DRIVER
+  DEP_FILE = CMakeFiles/bluepill2.dir/Core/Src/timstepper.c.obj.d
+  FLAGS = -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -ffreestanding
+  INCLUDES = -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Core/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Include
+  OBJECT_DIR = CMakeFiles/bluepill2.dir
+  OBJECT_FILE_DIR = CMakeFiles/bluepill2.dir/Core/Src
+
+build CMakeFiles/bluepill2.dir/Core/Src/gpio.c.obj: C_COMPILER__bluepill2_unscanned_Debug /mnt/c/Users/consp/stm32/bluepill2/Core/Src/gpio.c || cmake_object_order_depends_target_bluepill2
+  DEFINES = -DDEBUG -DSTM32F103xB -DUSE_HAL_DRIVER
+  DEP_FILE = CMakeFiles/bluepill2.dir/Core/Src/gpio.c.obj.d
+  FLAGS = -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -ffreestanding
+  INCLUDES = -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Core/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Include
+  OBJECT_DIR = CMakeFiles/bluepill2.dir
+  OBJECT_FILE_DIR = CMakeFiles/bluepill2.dir/Core/Src
+
+build CMakeFiles/bluepill2.dir/Core/Src/tim.c.obj: C_COMPILER__bluepill2_unscanned_Debug /mnt/c/Users/consp/stm32/bluepill2/Core/Src/tim.c || cmake_object_order_depends_target_bluepill2
+  DEFINES = -DDEBUG -DSTM32F103xB -DUSE_HAL_DRIVER
+  DEP_FILE = CMakeFiles/bluepill2.dir/Core/Src/tim.c.obj.d
+  FLAGS = -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -ffreestanding
   INCLUDES = -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Core/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Include
   OBJECT_DIR = CMakeFiles/bluepill2.dir
   OBJECT_FILE_DIR = CMakeFiles/bluepill2.dir/Core/Src
@@ -84,7 +116,7 @@ build CMakeFiles/bluepill2.dir/Core/Src/stm32f1xx_it.c.obj: C_COMPILER__bluepill
 build CMakeFiles/bluepill2.dir/Core/Src/stm32f1xx_hal_msp.c.obj: C_COMPILER__bluepill2_unscanned_Debug /mnt/c/Users/consp/stm32/bluepill2/Core/Src/stm32f1xx_hal_msp.c || cmake_object_order_depends_target_bluepill2
   DEFINES = -DDEBUG -DSTM32F103xB -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles/bluepill2.dir/Core/Src/stm32f1xx_hal_msp.c.obj.d
-  FLAGS = -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11
+  FLAGS = -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -ffreestanding
   INCLUDES = -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Core/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Include
   OBJECT_DIR = CMakeFiles/bluepill2.dir
   OBJECT_FILE_DIR = CMakeFiles/bluepill2.dir/Core/Src
@@ -92,7 +124,7 @@ build CMakeFiles/bluepill2.dir/Core/Src/stm32f1xx_hal_msp.c.obj: C_COMPILER__blu
 build CMakeFiles/bluepill2.dir/Core/Src/sysmem.c.obj: C_COMPILER__bluepill2_unscanned_Debug /mnt/c/Users/consp/stm32/bluepill2/Core/Src/sysmem.c || cmake_object_order_depends_target_bluepill2
   DEFINES = -DDEBUG -DSTM32F103xB -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles/bluepill2.dir/Core/Src/sysmem.c.obj.d
-  FLAGS = -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11
+  FLAGS = -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -ffreestanding
   INCLUDES = -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Core/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Include
   OBJECT_DIR = CMakeFiles/bluepill2.dir
   OBJECT_FILE_DIR = CMakeFiles/bluepill2.dir/Core/Src
@@ -100,7 +132,7 @@ build CMakeFiles/bluepill2.dir/Core/Src/sysmem.c.obj: C_COMPILER__bluepill2_unsc
 build CMakeFiles/bluepill2.dir/Core/Src/syscalls.c.obj: C_COMPILER__bluepill2_unscanned_Debug /mnt/c/Users/consp/stm32/bluepill2/Core/Src/syscalls.c || cmake_object_order_depends_target_bluepill2
   DEFINES = -DDEBUG -DSTM32F103xB -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles/bluepill2.dir/Core/Src/syscalls.c.obj.d
-  FLAGS = -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11
+  FLAGS = -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -ffreestanding
   INCLUDES = -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Core/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Include
   OBJECT_DIR = CMakeFiles/bluepill2.dir
   OBJECT_FILE_DIR = CMakeFiles/bluepill2.dir/Core/Src
@@ -108,7 +140,7 @@ build CMakeFiles/bluepill2.dir/Core/Src/syscalls.c.obj: C_COMPILER__bluepill2_un
 build CMakeFiles/bluepill2.dir/startup_stm32f103xb.s.obj: ASM_COMPILER__bluepill2_unscanned_Debug /mnt/c/Users/consp/stm32/bluepill2/startup_stm32f103xb.s || cmake_object_order_depends_target_bluepill2
   DEFINES = -DDEBUG -DSTM32F103xB -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles/bluepill2.dir/startup_stm32f103xb.s.obj.d
-  FLAGS = -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -x assembler-with-cpp -MMD -MP -g
+  FLAGS = -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -x assembler-with-cpp -MMD -MP -g -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -ffreestanding
   INCLUDES = -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Core/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Include
   OBJECT_DIR = CMakeFiles/bluepill2.dir
   OBJECT_FILE_DIR = CMakeFiles/bluepill2.dir
@@ -121,9 +153,9 @@ build CMakeFiles/bluepill2.dir/startup_stm32f103xb.s.obj: ASM_COMPILER__bluepill
 #############################################
 # Link the executable bluepill2.elf
 
-build bluepill2.elf: C_EXECUTABLE_LINKER__bluepill2_Debug cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f1xx.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio_ex.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc_ex.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dma.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pwr.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash_ex.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_exti.c.obj CMakeFiles/bluepill2.dir/Core/Src/main.c.obj CMakeFiles/bluepill2.dir/Core/Src/gpio.c.obj CMakeFiles/bluepill2.dir/Core/Src/spi.c.obj CMakeFiles/bluepill2.dir/Core/Src/stm32f1xx_it.c.obj CMakeFiles/bluepill2.dir/Core/Src/stm32f1xx_hal_msp.c.obj CMakeFiles/bluepill2.dir/Core/Src/sysmem.c.obj CMakeFiles/bluepill2.dir/Core/Src/syscalls.c.obj CMakeFiles/bluepill2.dir/startup_stm32f103xb.s.obj || cmake/stm32cubemx/STM32_Drivers
+build bluepill2.elf: C_EXECUTABLE_LINKER__bluepill2_Debug cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f1xx.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio_ex.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc_ex.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dma.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pwr.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash_ex.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_exti.c.obj CMakeFiles/bluepill2.dir/Core/Src/main.c.obj CMakeFiles/bluepill2.dir/Core/Src/stm32f1xx_it.c.obj CMakeFiles/bluepill2.dir/Core/Src/hcsr04.c.obj CMakeFiles/bluepill2.dir/Core/Src/uprintf.c.obj CMakeFiles/bluepill2.dir/Core/Src/usart_stm32f103.c.obj CMakeFiles/bluepill2.dir/Core/Src/timstepper.c.obj CMakeFiles/bluepill2.dir/Core/Src/gpio.c.obj CMakeFiles/bluepill2.dir/Core/Src/tim.c.obj CMakeFiles/bluepill2.dir/Core/Src/stm32f1xx_hal_msp.c.obj CMakeFiles/bluepill2.dir/Core/Src/sysmem.c.obj CMakeFiles/bluepill2.dir/Core/Src/syscalls.c.obj CMakeFiles/bluepill2.dir/startup_stm32f103xb.s.obj || cmake/stm32cubemx/STM32_Drivers
   FLAGS = -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -Wall -fdata-sections -ffunction-sections -O0 -g3
-  LINK_FLAGS = -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -T "/mnt/c/Users/consp/stm32/bluepill2/STM32F103XX_FLASH.ld" --specs=nano.specs -Wl,-Map=bluepill2.map -Wl,--gc-sections -Wl,--print-memory-usage
+  LINK_FLAGS = -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -T "/mnt/c/Users/consp/stm32/bluepill2/STM32F103XX_FLASH.ld" --specs=nano.specs -Wl,-Map=bluepill2.map -Wl,--gc-sections -Wl,--print-memory-usage    -mcpu=cortex-m3 -mthumb
   LINK_LIBRARIES = -lm
   OBJECT_DIR = CMakeFiles/bluepill2.dir
   POST_BUILD = :
@@ -184,9 +216,17 @@ build cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL
   OBJECT_DIR = cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir
   OBJECT_FILE_DIR = cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src
 
-build cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.c.obj: C_COMPILER__STM32_Drivers_unscanned_Debug /mnt/c/Users/consp/stm32/bluepill2/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.c || cmake_object_order_depends_target_STM32_Drivers
+build cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c.obj: C_COMPILER__STM32_Drivers_unscanned_Debug /mnt/c/Users/consp/stm32/bluepill2/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c || cmake_object_order_depends_target_STM32_Drivers
   DEFINES = -DDEBUG -DSTM32F103xB -DUSE_HAL_DRIVER
-  DEP_FILE = cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.c.obj.d
+  DEP_FILE = cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c.obj.d
+  FLAGS = -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11
+  INCLUDES = -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Core/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Include
+  OBJECT_DIR = cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir
+  OBJECT_FILE_DIR = cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src
+
+build cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.c.obj: C_COMPILER__STM32_Drivers_unscanned_Debug /mnt/c/Users/consp/stm32/bluepill2/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.c || cmake_object_order_depends_target_STM32_Drivers
+  DEFINES = -DDEBUG -DSTM32F103xB -DUSE_HAL_DRIVER
+  DEP_FILE = cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.c.obj.d
   FLAGS = -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11
   INCLUDES = -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Core/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/mnt/c/Users/consp/stm32/bluepill2/cmake/stm32cubemx/../../Drivers/CMSIS/Include
   OBJECT_DIR = cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir
@@ -277,7 +317,7 @@ build cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL
 #############################################
 # Object library STM32_Drivers
 
-build cmake/stm32cubemx/STM32_Drivers: phony cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f1xx.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio_ex.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc_ex.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dma.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pwr.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash_ex.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_exti.c.obj
+build cmake/stm32cubemx/STM32_Drivers: phony cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f1xx.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio_ex.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc_ex.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dma.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pwr.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash_ex.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_exti.c.obj
 
 
 #############################################
